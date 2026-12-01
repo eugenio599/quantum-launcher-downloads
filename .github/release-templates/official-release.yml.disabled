@@ -1,0 +1,21 @@
+# Inactive production release template. This file is not an Actions workflow.
+# Activate only after a verified Quantum Owner explicitly authorizes all five actions.
+name: Official release authorization gate
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Exact authorized stable version
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  locked:
+    runs-on: ubuntu-latest
+    environment: quantum-production
+    steps:
+      - name: Keep official publishing locked
+        run: |
+          echo 'Production release is locked. Verify the signed Quantum Owner approval, exact artifact hashes and all five actions before implementing publication.'
+          exit 1

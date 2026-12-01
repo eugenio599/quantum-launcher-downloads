@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "website": "https://quantum-launcher-hub.builtibis256.chatgpt.site/",
+  "official_launcher_status": "coming_soon",
+  "production_publishing_enabled": false,
+  "downloads_enabled": false,
+  "automatic_updates_enabled": false,
+  "repository": "eugenio599/quantum-launcher-downloads",
+  "require_verified_quantum_owner": true,
+  "require_explicit_owner_confirmation": true
+}
